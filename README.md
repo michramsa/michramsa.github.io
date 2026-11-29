@@ -14,6 +14,10 @@ Research Projects:
 - Working with small enzymes: "Network analysis of residue interaction networks (RINs) for small single chain enzymes" - Michelle Ramsahoye and Mirela Alistar (undergoing major revisions in PLOS Computational Biology)
 - Working with rare and novel viral proteins: "Revisiting graph-based approaches for small protein analysis: Insights from anti-CRISPR protein networks" - Michelle Ramsahoye and Mirela Alistar (published on bioRxiv)
 
+### Student Life AI Symposium Student Panel
+![Michelle with Student Life, Oct 2026](images/student_panel_2026.jpg)
+Michelle speaking for Student Panel, Oct 2026
+
 ### Seed Gathering 2025 with Harvest of All First Nations
 ![Michelle with HAFN, Sept 2025](images/hafn2025.jpg)
 Michelle with HAFN, Sept 2025 - [More information about Harvest of All First Nations](https://hafnco.org/)
