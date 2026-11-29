@@ -28,6 +28,6 @@ Michelle with CSEPF, Summer 2023 - [More information about CSEPF](https://csepf.
 - [Bluesky](https://bsky.app/profile/lusnu.bsky.social)
 - [Google Scholar](https://scholar.google.com/citations?user=pHODSSAAAAAJ&hl=en)
 
-### CV (last updated 4/08/2026)
+### CV (last updated 11/29/2026)
 <embed src="images/CV_11292026.pdf" type="application/pdf" width="100%" height="800px">
 
