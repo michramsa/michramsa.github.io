@@ -29,5 +29,5 @@ Michelle with CSEPF, Summer 2023 - [More information about CSEPF](https://csepf.
 - [Google Scholar](https://scholar.google.com/citations?user=pHODSSAAAAAJ&hl=en)
 
 ### CV (last updated 4/08/2026)
-<embed src="images/CV_04_08_2026 (1).pdf" type="application/pdf" width="100%" height="800px">
+<embed src="images/CV_11292026.pdf" type="application/pdf" width="100%" height="800px">
 
